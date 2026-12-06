@@ -10,6 +10,14 @@ Please use **[GitHub Discussions](https://github.com/JamstackTemplates/Discuss/d
 - **Support & Community Forum:** [JamstackTemplates/Discuss Discussions](https://github.com/JamstackTemplates/Discuss/discussions)
 - **Welcome Post:** [Welcome to the Jamstacks Community & Support Forum!](https://github.com/JamstackTemplates/Discuss/discussions/1)
 
+## New to GitHub?
+
+Anyone can browse and search existing discussions without an account. To ask a question, reply to a thread, or upvote ideas, you will need a free GitHub account:
+
+1. Visit **[github.com/signup](https://github.com/signup)** and create a free account using your email address.
+2. Verify your email address and sign in to GitHub.
+3. Return to **[JamstackTemplates/Discuss Discussions](https://github.com/JamstackTemplates/Discuss/discussions)** and click **New discussion** (or reply to an existing thread).
+
 ## Forum Categories
 
 - **[Q&A](https://github.com/JamstackTemplates/Discuss/discussions/categories/q-a)** — Get help with launching sites from templates, custom domains & DNS, GitHub Pages builds, themes, and hosted components like support forms.
